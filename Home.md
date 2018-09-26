@@ -34,6 +34,8 @@ Opt-out or deletion procedures must be free of charge to the end-user.
 
 Opt-out should not require persistence or maintenance. Technologies such as opt-out cookies or routine renewals put undue burden on a user.
 
+Opt-out and deletion should take no longer than 30 days with an optional choice to rescind request within the 30 days at the company's discretion.  An example might be the user requests deletion, has the choice to undo the request for 14 days, after which the company has 16 days to proceed with deleting.
+
 If deletion is unfeasible, the data can optionally be scrambled.
 
 https://chiefmartec.com/2018/04/marketing-technology-landscape-supergraphic-2018/
