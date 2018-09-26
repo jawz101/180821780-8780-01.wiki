@@ -23,7 +23,7 @@ Opt-in is preferred versus opt-out
 
 Collection and Personalization should be controllable.
 
-Example: Some people not only want Google to cease advertisement personalization but also not log their visits across the web. Collection should cease altogether.
+`Example: Some people not only want Google to cease advertisement personalization but also not log their visits across the web. Collection should cease altogether.`
 
 Companies must prominently disclose any third parties and affiliates who have access to data and what specific types of data are collected and/or transferred to third parties prior to and remain accessible to the end user. The user must receive notification during collection and information on the frequency and amount of data prior to collection. All entities must be represented and individually consented at time of collection and previews of the data each entity collects must be accessible by the user.
 
@@ -31,8 +31,8 @@ Every company represented by a product or service must be disclosed and have ind
 
 If permissions are permanent they must give the option to consent once.
 
-Example: LastPass Password Manager Android app contains code provided by and establishes network connections to at least 4 additional companies: Facebook Graph, Fiksu, Crashlytics, Segment
-This is a password manager that can have Accessibility permission, Draw Over Other Apps, and Usage Access on a mobile device- each of which has the ability to observe a lot of user interactions.  Therefore, each company represented by the host app must present option for consent, provide a preview of the data they want to collect, and alert the user when that data is being collected.
+`Example: LastPass Password Manager Android app contains code provided by and establishes network connections to at least 4 additional companies: Facebook Graph, Fiksu, Crashlytics, Segment`
+`This is a password manager that can have Accessibility permission, Draw Over Other Apps, and Usage Access on a mobile device- each of which has the ability to observe a lot of user interactions.  Therefore, each company represented by the host app must present option for consent, provide a preview of the data they want to collect, and alert the user when that data is being collected.`
 
 Entities must report what data is collected of the user on an annual basis.
 
@@ -52,8 +52,8 @@ To request deletion of user data the user must be able to request deletion elect
 
 Opt-out should not require persistence or maintenance. Technologies such as opt-out cookies or routine renewals put undue burden on a user.
 
-Example: the Network Advertising Alliance http://optout.networkadvertising.org
-allows users to opt-out of data collection from several advertising and analytic companies via a browser cookie or mobile application.  If the user uninstalls the mobile application or deletes the browser cookie, collection and personalization must not resume. Therefore, this is not a valid persistent opt-out. Google, The Digital Advertising Alliance, TRUSTe, Allspark are other entities that offer and require apps or browser extensions to maintain some form of opt-out control. This puts a lot of burden on users to have knowledge of each technology to maintain consent nor is it all-inclusive of the thousands of other companies that do not offer such mechanism.
+`Example: the Network Advertising Alliance http://optout.networkadvertising.org`
+`allows users to opt-out of data collection from several advertising and analytic companies via a browser cookie or mobile application.  If the user uninstalls the mobile application or deletes the browser cookie, collection and personalization must not resume. Therefore, this is not a valid persistent opt-out. Google, The Digital Advertising Alliance, TRUSTe, Allspark are other entities that offer and require apps or browser extensions to maintain some form of opt-out control. This puts a lot of burden on users to have knowledge of each technology to maintain consent nor is it all-inclusive of the thousands of other companies that do not offer such mechanism.`
 
 If the user requests a company to delete data, regardless of anonymization, they must delete all rows and data in their systems and backups. Not a delete/hidden flag but a hard delete. In some industries, such as healthcare, databases are not designed to hard delete data. Patient data critical and requires auditing. There may be a "delete flag" that is flipped in a row in the database but the record still exists on the backend. If the database is compromised, the attacker can see this soft deleted data because it is still present. Behavioral analytics is not crucial to keep.
 
