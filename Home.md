@@ -4,6 +4,8 @@ https://www.ntia.doc.gov/federal-register-notice/2018/request-comments-developin
 
 Request for Comments on Developing the Administration’s Approach to Consumer Privacy
 
+"User" refers to U.S. citizens or customer of U.S. company regardless of citizenship.
+
 User data may include personally identifiable information, behavioral analytics and telemetry, sentiment, financial transactions, personal communication transactions and device logs, sensor data, and identifiers.
 
 If the user requests a company to delete data, regardless of anonymization, they must delete all rows and data in their systems and backups. Not a delete/hidden flag but a hard delete. In some industries, such as healthcare, databases are not designed to hard delete data. Patient data critical and requires auditing. There may be a "delete flag" that is flipped in a row in the database but the record still exists on the backend. If the database is compromised, the attacker can see this soft deleted data because it is still present. Behavioral analytics is not crucial to keep.
