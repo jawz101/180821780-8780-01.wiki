@@ -22,23 +22,27 @@ Ensure timely security updates to software products and hardware involved in col
 Opt-in is preferred versus opt-out
 
 Collection and Personalization should be controllable.
+
 Example: Some people not only want Google to cease advertisement personalization but also not log their visits across the web. Collection should cease altogether.
 
-Full disclosure of third parties and affiliates who have access to data and what specific types of data on the user are accessible or transferred to third parties prior to and continually accessible. The user must receive notification during collection and information on the frequency and amount of data prior to collection. All entities must be represented and individually consented at time of collection and previews of the data each entity collects must be accessessible by the user.
+Companies must prominently disclose any third parties and affiliates who have access to data and what specific types of data are collected and/or transferred to third parties prior to and remain accessible to the end user. The user must receive notification during collection and information on the frequency and amount of data prior to collection. All entities must be represented and individually consented at time of collection and previews of the data each entity collects must be accessible by the user.
 
 Every company represented by a product or service must be disclosed and have individual consent, and ability for end user to preview the actual data that is sent from the user to the company.
 
 If permissions are permanent they must give the option to consent once.
+
 Example: LastPass Password Manager Android app contains code provided by and establishes network connections to at least 4 additional companies: Facebook Graph, Fiksu, Crashlytics, Segment
 This is a password manager that can have Accessibility permission, Draw Over Other Apps, and Usage Access on a mobile device- each of which has the ability to observe a lot of user interactions.  Therefore, each company represented by the host app must present option for consent, provide a preview of the data they want to collect, and alert the user when that data is being collected.
 
+Entities must report what data is collected of the user on an annual basis.
+
 ## Ability to Export Data
 
-Entities must report what data is collected of the user on an annual basis. The user must have the ability to export the data in acceptable standard formats for each type of collected data if they so choose. Examples of standard formats include plain text, xml, json, csv, jpg, png, bmp, tiff, or any other open standard.
+The user must have the ability to export the data in acceptable standard formats for each type of collected data if they so choose. Examples of standard formats include plain text, xml, json, csv, jpg, png, bmp, tiff, or any other open standard.
 
 ## Entities Acting as Intermediary to Facilitate Transactions or Communication
 
-If an entity acts as an intermediary to another entity to process the transaction they must not be able to view or store the data and each transaction must use a unique identifier. Example: if a user makes a purchase on a credit card machine or online shopping cart, the merchant does not need to see the credit card number nor pass a credit card number. Instead, transmit a unique identifier for that transaction for that particular account so that an attacker cannot collect credit card numbers for later reuse.
+If an entity acts as an intermediary to another entity to process the transaction, the intermediary must not be able to view or store the data and each transaction must use a unique identifier. Example: if a user makes a purchase on a credit card machine or online shopping cart, the merchant does not need to see the credit card number nor pass a credit card number. Instead, transmit a unique identifier for that transaction for that particular account so that an attacker cannot collect credit card numbers for later reuse.
 
 ## Opting Out and Requests for Deletion
 
