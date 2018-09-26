@@ -1,8 +1,6 @@
-
-
 https://www.ntia.doc.gov/federal-register-notice/2018/request-comments-developing-administration-s-approach-consumer-privacy
 
-Request for Comments on Developing the Administration’s Approach to Consumer Privacy
+**Request for Comments on Developing the Administration’s Approach to Consumer Privacy**
 
 "User" refers to U.S. citizens or customer of U.S. company regardless of citizenship.
 
@@ -42,13 +40,9 @@ https://chiefmartec.com/2018/04/marketing-technology-landscape-supergraphic-2018
 
 https://datatransparencylab.org/
 
-Ps
-Scenarios i can't tell if i address with what I've outlined above:
+P.S. Scenarios I can't tell if I address with what I've outlined above:
 
-If I buy something at a store and they ask if I want to have my receipt emailed to me, that doesn't mean i consent to them using my email for any other purpose.
-
-If I buy a car that happens to include an infotainment system, signing all of the stuff to finish the purchase paperwork shouldn't mean I've consented in marketing for credit cards, activated a Sirius subscription, and consented for my vehicle to have a cellular connection.
-
-If i buy a house, I don't need the floodgates opened on what resulting public information that produces can be used for.
-
-Robocalls
+* If I buy something at a store and they ask if I want to have my receipt emailed to me, that doesn't mean i consent to them using my email for any other purpose.
+* If I buy a car that happens to include an infotainment system, signing all of the stuff to finish the purchase paperwork shouldn't mean I've consented in marketing for credit cards, activated a Sirius subscription, and consented for my vehicle to have a cellular connection.
+* If i buy a house, I don't need the floodgates opened on what resulting public information that produces can be used for.
+* Robocalls
