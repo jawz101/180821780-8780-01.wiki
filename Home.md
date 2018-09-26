@@ -30,6 +30,8 @@ To opt-out or remove data, the user must not have to provide more information to
 
 Opt-out or deletion procedures must be free of charge to the end-user.
 
+Opt-out should not require persistence or maintenance. Technologies such as opt-out cookies or routine renewals put undue burden on a user.
+
 If deletion is unfeasible, the data can optionally be scrambled.
 
 https://chiefmartec.com/2018/04/marketing-technology-landscape-supergraphic-2018/
