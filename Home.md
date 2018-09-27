@@ -65,7 +65,7 @@ Anonymization does not supersede the user’s choice to opt-out or remove their 
 
 Opt-out and deletion should take no longer than 30 days with an optional choice to rescind request within the 30 days at the company's discretion.  An example might be the user requests deletion, has the choice to undo the request for 14 days, after which the company has 16 days to proceed with deleting.
 
-If deletion is unfeasible, the data may optionally be scrambled or defaulted to an ambiguous value (that is, not simply attributed to an anonymized identifier but a completely invalidated data point.  A database query can simply be designed to exclude "and not equal to 'AAAAAAA' to exclude all rows that have been made ambiguous.)
+If deletion is unfeasible, all data associated with the user may be scrambled or defaulted to an ambiguous value to maintain database integrity.  That is, not simply attributed to an anonymized identifier but a completely invalidated data point.  A database query can simply be designed to exclude "and not equal to 'AAAAAAA' to exclude all rows that have been made ambiguous.
 
 https://chiefmartec.com/2018/04/marketing-technology-landscape-supergraphic-2018/
 
