@@ -36,6 +36,10 @@ If permissions are permanent they must give the option to consent once.
 
 Entities must report what data is collected of the user on an annual basis.
 
+If a service is offered that prompts for an identifier they cannot use it for purposes outside the scope of its intended function without the user giving explicit consent.
+
+`Examples: I go to Best Buy and they ask if I want my receipt emailed to me.  That does not imply that they can use my email for marketing purposes as I did not consent to that. If a chat app requires my phone number for some sort of verification process, that does not allow them to also use the identifier for user tracking for marketing purposes.`
+
 ## Ability to Export Data
 
 The user must have the ability to export the data in acceptable standard formats for each type of collected data if they so choose. Examples of standard formats include plain text, xml, json, csv, jpg, png, bmp, tiff, or any other open standard.
