@@ -40,6 +40,15 @@ If a service is offered that prompts for an identifier they cannot use it for pu
 
 `Examples: I go to Best Buy and they ask if I want my receipt emailed to me.  That does not imply that they can use my email for marketing purposes as I did not consent to that. If a chat app requires my phone number for some sort of verification process, that does not allow them to also use the identifier for user tracking for marketing purposes.`
 
+Policy that clearly prevents this from happening.  I'm quoting this from a Mozilla bug since it describes the situation best and I believe this sort've behavior occurs often in analytic technologies:
+> [triage] Potentially critical - I'm concerned about:
+> - User disables telemetry
+> - We still collect measurements
+> - User re-enables telemetry
+> - We send measurements collected while telemetry is disabled
+
+> Which violates user consent. I'm less concerned about storing data that the user consented to be captured when they had telemetry enabled.
+
 ## Ability to Export Data
 
 The user must have the ability to export the data in acceptable standard formats for each type of collected data if they so choose. Examples of standard formats include plain text, xml, json, csv, jpg, png, bmp, tiff, or any other open standard.
