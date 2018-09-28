@@ -16,6 +16,7 @@ Perform annual audits by a third party.
 
 Ensure timely security updates to software products and hardware involved in collection, transmission, and storage of data.
 
+Service providers must implement an authentication scheme to prevent spoofing.  Neighbor spoofing, for example, is a common abuse in the telecom industry. If someone can pretend to be another subscriber, that is not sufficient authentication to establish a connection.
 
 ## User Consent and Disclosure
 
@@ -79,11 +80,3 @@ If deletion is unfeasible, all data associated with the user may be scrambled or
 https://chiefmartec.com/2018/04/marketing-technology-landscape-supergraphic-2018/
 
 https://datatransparencylab.org/
-
-_P.S. Scenarios I can't tell if I address with what I've outlined above:_
-
-_* If I buy a car that happens to include an infotainment system, signing all of the stuff to finish the purchase paperwork shouldn't mean I've consented in marketing for credit cards, activated a Sirius subscription, and consented for my vehicle to have a cellular connection._
-
-_* If i buy a house, I don't need the floodgates opened on what resulting public information that produces can be used for._
-
-_* Robocalls_
