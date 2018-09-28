@@ -49,6 +49,8 @@ Policy that clearly prevents this from happening.  I'm quoting this from a Mozil
 
 > Which violates user consent. I'm less concerned about storing data that the user consented to be captured when they had telemetry enabled.
 
+source cited: https://bugzilla.mozilla.org/show_bug.cgi?id=1371447#c1
+
 ## Ability to Export Data
 
 The user must have the ability to export the data in acceptable standard formats for each type of collected data if they so choose. Examples of standard formats include plain text, xml, json, csv, jpg, png, bmp, tiff, or any other open standard.
