@@ -18,6 +18,8 @@ Ensure timely security updates to software products and hardware involved in col
 
 Service providers must implement an authentication scheme to prevent spoofing.  Neighbor spoofing, for example, is a common abuse in the telecom industry. If someone can pretend to be another subscriber, that is not sufficient authentication to establish a connection.
 
+Systems must record user and administrator authentication and keep the audit immutable for X timeframe.
+
 ## User Consent and Disclosure
 
 Opt-in is preferred versus opt-out
@@ -32,6 +34,8 @@ If permissions are permanent they must give an additional option to consent for 
 `This is a password manager that can have Accessibility permission, Draw Over Other Apps, and Usage Access on a mobile device- each of which has the ability to observe a lot of user interactions.  Therefore, each company represented by the host app must present option for consent, provide a preview of the data they want to collect, and alert the user when that data is being collected.`
 
 Entities must report what data is collected of the user on an annual basis.
+
+Permissions such as location must not collect more frequently nor more accurately than what is advertised as the primary purpose of the service. And thresholds must be adjustable by the user. Ex: If timezone is sufficient or accuracy within state, region, city, or a practical unit of measurement- sane defaults must be used. A weather app may only need accuracy within a few miles while a navigation service may need a more accurate measurement. If the user overrides the accuracy allowed the location may opt to fuzz a location within the user's desired threshold if the service requires a data point. App wants location in feet. User consents to no more than 25 miles accuracy. App should take a location somewhere at least 25 miles away.
 
 If a service is offered that prompts for an identifier they cannot use it for purposes outside the scope of its intended function without the user giving explicit consent.
 
