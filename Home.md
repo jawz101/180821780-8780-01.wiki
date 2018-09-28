@@ -40,7 +40,7 @@ If a service is offered that prompts for an identifier they cannot use it for pu
 
 `Examples: I go to Best Buy and they ask if I want my receipt emailed to me.  That does not imply that they can use my email for marketing purposes as I did not consent to that. If a chat app requires my phone number for some sort of verification process, that does not allow them to also use the identifier for user tracking for marketing purposes.`
 
-Policy that clearly prevents this from happening.  I'm quoting this from a Mozilla bug since it describes the situation best and I believe this sort've behavior occurs often in analytic technologies:
+This I think is a big problem: Policy that clearly prevents this from happening.  I'm quoting this from a Mozilla bug since it describes the situation best and I believe this sort've behavior occurs often in analytic technologies:
 > [triage] Potentially critical - I'm concerned about:
 > - User disables telemetry
 > - We still collect measurements
