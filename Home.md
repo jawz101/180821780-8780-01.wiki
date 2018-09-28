@@ -51,6 +51,8 @@ This I think is a big problem: Policy that clearly prevents this from happening.
 
 source cited: https://bugzilla.mozilla.org/show_bug.cgi?id=1371447#c1
 
+`Imagine if Google or Facebook have an opt-out that pauses collecting history data. In reality it's still logging your behaviors. If you toggle the setting back on to consent- even for an instant- they immediately pull all of that backlogged history.`
+
 ## Ability to Export Data
 
 The user must have the ability to export the data in acceptable standard formats for each type of collected data if they so choose. Examples of standard formats include plain text, xml, json, csv, jpg, png, bmp, tiff, or any other open standard.
