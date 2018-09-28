@@ -25,7 +25,7 @@ Companies must prominently disclose any third parties and affiliates who have ac
 
 Every company represented by a product or service must be disclosed and have individual consent, and ability for end user to preview the actual data that is sent from the user to the company.
 
-If permissions are permanent they must give the option to consent once.
+If permissions are permanent they must give an additional option to consent for one-time use.
 
 `Example: LastPass Password Manager Android app contains code provided by and establishes network connections to at least 4 additional companies: Facebook Graph, Fiksu, Crashlytics, Segment`
 `This is a password manager that can have Accessibility permission, Draw Over Other Apps, and Usage Access on a mobile device- each of which has the ability to observe a lot of user interactions.  Therefore, each company represented by the host app must present option for consent, provide a preview of the data they want to collect, and alert the user when that data is being collected.`
