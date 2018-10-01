@@ -20,6 +20,8 @@ Service providers must implement an authentication scheme to prevent spoofing.  
 
 Systems must record user and administrator authentication and keep the audit immutable for X timeframe.
 
+Social Security Numbers, in whole or in part, must not be used for user verification in commerce. A physical Time-based One-time Password authenticator would reduce the value of personally identifiable information when verifying users.
+
 ## User Consent and Disclosure
 
 Opt-in is preferred versus opt-out
