@@ -12,7 +12,7 @@ Specific requirements for user and administrator authentication. Data must be se
 
 Firewalls, intrusion detection, and prevention must be implemented.
 
-Perform annual audits by a third party.
+Perform annual formal audit by one or more external third parties. Proof of remediation by X timeframe of all recommended critical, practical, or feasible vulnerabilities.
 
 Ensure timely security updates to software products and hardware involved in collection, transmission, and storage of data.
 
