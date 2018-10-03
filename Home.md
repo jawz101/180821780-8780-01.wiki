@@ -6,6 +6,8 @@ https://www.ntia.doc.gov/federal-register-notice/2018/request-comments-developin
 
 User data may include personally identifiable information, behavioral analytics and telemetry, sentiment, financial transactions, personal communication transactions and device logs, sensor data, and identifiers.
 
+Policy is retroactive and moving forward.
+
 ## Security of Data
 
 Specific requirements for user and administrator authentication. Data must be secured in transit and at rest.
