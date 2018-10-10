@@ -6,7 +6,9 @@ https://www.ntia.doc.gov/federal-register-notice/2018/request-comments-developin
 
 User data may include personally identifiable information, behavioral analytics and telemetry, sentiment, financial transactions, personal communication transactions and device logs, sensor data, and identifiers.
 
-Policy is retroactive and moving forward.
+The examples provided are not intended to single any company out. Using real-world examples simply gives context to universal concerns.
+
+Policy is retroactive.
 
 ## Security of Data
 
