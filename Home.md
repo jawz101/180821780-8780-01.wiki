@@ -81,7 +81,7 @@ Opt-out should not require persistence or maintenance. Technologies such as opt-
 
 If the user requests a company to delete data, regardless of anonymization, they must delete all rows and data in their systems and backups. Not a delete/hidden flag but a hard delete. In some industries, such as healthcare, databases are not designed to hard delete data. Patient data critical and requires auditing. There may be a "delete flag" that is flipped in a row in the database but the record still exists on the backend. If the database is compromised, the attacker can see this soft deleted data because it is still present. Behavioral analytics is not crucial to keep.
 
-Anonymization does not supersede the user’s choice to opt-out or remove their data. If the user does not want their data collected, it must be removed even if it was anonymized.
+Anonymization does not satisfy the user’s choice to opt-out or remove their data. If the user does not want their data collected, it must be removed even if it was anonymized.
 
 Opt-out and deletion should take no longer than 30 days with an optional choice to rescind request within the 30 days at the company's discretion.  An example might be the user requests deletion, has the choice to undo the request for 14 days, after which the company has 16 days to proceed with deleting.
 
