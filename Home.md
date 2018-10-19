@@ -36,7 +36,7 @@ Every company represented by a product or service must be disclosed and have ind
 
 All access to user's data, must be recorded and viewable by the user.
 
-All transfers of ownerships of user data must be consented to by the user. Language should clearly state if data is duplicated or if it is a transfer of ownership and give the user the right to to deny permission to duplicate or transfer their user data to another company. 
+The user must be notified of all transfers of ownerships of user data. Language should clearly state if data is duplicated or if it is a transfer of ownership and give the user the right to to deny permission to duplicate or transfer their user data to another company. All transactions of user data should also contain metadata within itself that keeps a log of the data's entire transaction history.  For instance, The user needs to know how, when, what, why, who their phone number has been passed around over time 
 
 If permissions are permanent they must give an additional option to consent for one-time use.
 
