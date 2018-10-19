@@ -34,12 +34,16 @@ Companies must prominently disclose any third parties and affiliates who have ac
 
 Every company represented by a product or service must be disclosed and have individual consent, and ability for end user to preview the actual data that is sent from the user to the company.
 
+All access to user's data, must be recorded and viewable by the user.
+
+All transfers of ownerships of user data must be consented to by the user. Language should clearly state if data is duplicated or if it is a transfer of ownership and give the user the right to to deny permission to duplicate or transfer their user data to another company. 
+
 If permissions are permanent they must give an additional option to consent for one-time use.
 
 `Example: LastPass Password Manager Android app contains code provided by and establishes network connections to at least 4 additional companies: Facebook Graph, Fiksu, Crashlytics, Segment`
 `This is a password manager that can have Accessibility permission, Draw Over Other Apps, and Usage Access on a mobile device- each of which has the ability to observe a lot of user interactions.  Therefore, each company represented by the host app must present option for consent, provide a preview of the data they want to collect, and alert the user when that data is being collected.`
 
-Entities must report what data is collected of the user on an annual basis.
+Companies must report what data is collected of the user on an annual basis.
 
 Permissions such as location must not collect more frequently nor more accurately than what is advertised as the primary purpose of the service. And thresholds must be adjustable by the user. Ex: If timezone is sufficient or accuracy within state, region, city, or a practical unit of measurement- sane defaults must be used. A weather app may only need accuracy within a few miles while a navigation service may need a more accurate measurement. If the user overrides the accuracy allowed the location may opt to fuzz a location within the user's desired threshold if the service requires a data point. App wants location in feet. User consents to no more than 25 miles accuracy. App should take a location somewhere at least 25 miles away.
 
