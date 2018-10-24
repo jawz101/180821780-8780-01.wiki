@@ -34,9 +34,7 @@ Companies must prominently disclose any third parties and affiliates who have ac
 
 Every company represented by a product or service must be disclosed and have individual consent, and ability for end user to preview the actual data that is sent from the user to the company.
 
-All access to user's data, must be recorded and viewable by the user.
-
-The user must be notified of all transfers of ownerships of user data. Language should clearly state if data is duplicated or if it is a transfer of ownership and give the user the right to to deny permission to duplicate or transfer their user data to another company. All transactions of user data should also contain metadata within itself that keeps a log of the data's entire transaction history.  For instance, The user needs to know how, when, what, why, who their phone number has been passed around over time 
+All access attempts to a user's data must be logged and viewable by the user.  The user must be notified of all transfers of their user data and have the option to prevent each transaction or cease them altogether. (to cease does not mean pause temporarily yet retain until resumption.)  Examples of transfers include transactions, duplicated to another company or if the company changes ownership.  The user must have the ability to see a retained log of these transactions and have the ability to cease the transfers prior to and during.
 
 If permissions are permanent they must give an additional option to consent for one-time use.
 
