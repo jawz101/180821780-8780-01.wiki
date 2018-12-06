@@ -43,9 +43,9 @@ Permissions such as location must not collect more frequently nor more accuratel
 
 If an identifier is collected the use must be aware of its purposes.
 
-`Example: I go to Best Buy and they ask if I want my receipt emailed to me.  That does not imply that they can use my email for marketing purposes as I did not consent to that. If a chat app requires my phone number for some sort of verification process, that does not allow them to also use the identifier for user tracking for marketing purposes.`
+`Example: I make a purchase at a store and they ask if I want my receipt emailed to me.  That does not imply that they can use my email for marketing purposes as I had not consented to use the my data beyond the described intention. If a chat app requires my phone number for some sort of verification process, that does not allow them to share that information with 3rd parties unless I can prevent it.`
 
-This I think is a big problem: Policy that clearly prevents this from happening.  I'm quoting this from a Mozilla bug since it describes the situation best and it is a safe assumption this occurs often in analytic technologies:
+The following example, I think, is a problem:  I'm quoting this from a Mozilla bug since it describes the situation best and it is a safe assumption this occurs often in analytic technologies:
 > [triage] Potentially critical - I'm concerned about:
 > - User disables telemetry
 > - We still collect measurements
