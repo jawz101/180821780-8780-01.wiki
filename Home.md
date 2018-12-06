@@ -69,9 +69,9 @@ If an entity acts as an intermediary to another entity to process the transactio
 
 Opt-in is preferred versus opt-out
 
-To opt-out or remove data, the user must not have to provide more information to verify their identity than what they have collected. That is, the user must not have to mail a copy of a driver's license, write a letter, or provide additional identifiers to verify identity than what the entity has.
-
 To request deletion of user data the user must be able to request deletion electronically, it must be an easily discoverable feature.  Opt-out or deletion procedures must be free of charge to the end-user.
+
+To opt-out or remove data, the user must not have to provide more information to verify their identity than what they have collected. That is, the user must not have to mail a copy of a driver's license, write a letter, or provide additional identifiers to verify identity than what the entity has.
 
 Opt-out should not require persistence or maintenance. Technologies such as opt-out cookies or routine renewals put undue burden on a user.
 
@@ -82,9 +82,9 @@ If the user requests a company to delete data, they must delete all rows and dat
 
 `In some industries, such as healthcare, databases are not designed to hard delete data, as patient data critical and requires auditing. There may be a "delete flag" that is flipped in a row in the database but the record still exists on the backend. If the database is compromised, the attacker can see this soft deleted data because it is still present. Marketing data, however, is not critical data.`
 
-Opt-out and deletion should take no longer than 30 days with an optional choice to rescind request within the 30 days at the company's discretion.  An example might be the user requests deletion, has the choice to undo the request for 14 days, after which the company has 16 days to proceed with deleting.
-
 If deletion is unfeasible, _all_ data associated with the user may be scrambled or defaulted to an ambiguous value to maintain database integrity.  That is, not simply attributed to an anonymized identifier but all data on that user is set to a default ambiguous value for that data type (ex: datetimes set to '1900-01-01 00:00:00:00', varchars set to 'ZZZZ').  A database query can simply be designed to exclude "where not equal to 'ZZZZ'" to exclude all data on users that have been made ambiguous.
+
+Opt-out and deletion should take no longer than 30 days with an optional choice to rescind request within the 30 days at the company's discretion.  An example might be the user requests deletion, has the choice to undo the request for 14 days, after which the company has 16 days to proceed with deleting.
 
 https://chiefmartec.com/2018/04/marketing-technology-landscape-supergraphic-2018/
 
