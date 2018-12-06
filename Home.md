@@ -31,9 +31,6 @@ The user must be notified of all transfers of their user data and have the optio
 
 If 3rd party transfer permissions are permanent they must give an additional option to consent for one-time use.
 
-
-Companies must report what data is collected of the user on an annual basis.
-
 ## Minimal Data Collection
 
 `Example: LastPass Password Manager Android app contains code provided by and establishes network connections to at least 4 additional companies: Facebook Graph, Fiksu, Crashlytics, Segment`
