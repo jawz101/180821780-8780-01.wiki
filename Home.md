@@ -41,9 +41,9 @@ Companies must report what data is collected of the user on an annual basis.
 
 Permissions such as location must not collect more frequently nor more accurately than what is advertised as the primary purpose of the service. And thresholds must be adjustable by the user. Ex: If timezone is sufficient or accuracy within state, region, city, or a practical unit of measurement- sane defaults must be used. A weather app may only need accuracy within a few miles while a navigation service may need a more accurate measurement. If the user overrides the accuracy allowed the location may opt to fuzz a location within the user's desired threshold if the service requires a data point. App wants location in feet. User consents to no more than 25 miles accuracy. App should take a location somewhere at least 25 miles away.
 
-If a service is offered that prompts for an identifier they cannot use it for purposes outside the scope of its intended function without the user giving explicit consent.
+If an identifier is collected the use must be aware of its purposes.
 
-`Examples: I go to Best Buy and they ask if I want my receipt emailed to me.  That does not imply that they can use my email for marketing purposes as I did not consent to that. If a chat app requires my phone number for some sort of verification process, that does not allow them to also use the identifier for user tracking for marketing purposes.`
+`Example: I go to Best Buy and they ask if I want my receipt emailed to me.  That does not imply that they can use my email for marketing purposes as I did not consent to that. If a chat app requires my phone number for some sort of verification process, that does not allow them to also use the identifier for user tracking for marketing purposes.`
 
 This I think is a big problem: Policy that clearly prevents this from happening.  I'm quoting this from a Mozilla bug since it describes the situation best and it is a safe assumption this occurs often in analytic technologies:
 > [triage] Potentially critical - I'm concerned about:
