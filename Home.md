@@ -4,7 +4,7 @@ https://www.ntia.doc.gov/federal-register-notice/2018/request-comments-developin
 
 "User" refers to U.S. citizens or customer of U.S. company regardless of citizenship.
 
-"User data" may include personally identifiable information, behavioral analytics and telemetry, sentiment, financial transactions, personal communication transactions and device logs, sensor data, and identifiers.
+"User data" may include personally identifiable information, behavioral analytics and telemetry, sentiment, financial transactions, personal communication transactions and device logs, sensor data, media(photos/pictures/images/video)/voice recordings/speech recognition, optical character recognition, handwriting), metadata, and device identifiers.
 
 N.B. - The examples provided are not intended to single any company out. Using real-world examples simply gives context to universal concerns.
 
@@ -27,7 +27,7 @@ Social Security Numbers, in whole or in part, must not be used for user verifica
 Companies must prominently disclose any third parties and affiliates who have access to data and what specific types of data are collected and/or transferred to third parties prior to and remain accessible to the end user. The user must receive notification during collection and information on the frequency and amount of data prior to collection. All entities must be represented and individually consented at time of collection and previews of the data each entity collects must be accessible by the user.
 [The 600+ Companies PayPal Shares Your Data With](https://www.schneier.com/blog/archives/2018/03/the_600_compani.html)
 
-The user must be notified of all transfers of their user data and have the option to prevent each transaction or cease them altogether. (to cease does not mean pause temporarily yet retain until resumption.)  Examples of transfers include transactions, duplicated to another company or if the company changes ownership.
+The user must be notified of all transfers of their user data and have the option to prevent each transaction or cease them altogether.  Examples of transfers include transactions, duplicated to another company or if the company changes ownership.
 
 If 3rd party transfer permissions are permanent they must give an additional option to consent for one-time use.
 
@@ -38,7 +38,7 @@ If 3rd party transfer permissions are permanent they must give an additional opt
 
 Permissions such as location must not collect more frequently nor more accurately than what is advertised as the primary purpose of the service. And thresholds must be adjustable by the user. Ex: If timezone is sufficient or accuracy within state, region, city, or a practical unit of measurement- sane defaults must be used. A weather app may only need accuracy within a few miles while a navigation service may need a more accurate measurement. If the user overrides the accuracy allowed the location may opt to fuzz a location within the user's desired threshold if the service requires a data point. App wants location in feet. User consents to no more than 25 miles accuracy. App should take a location somewhere at least 25 miles away.
 
-If an identifier is collected the use must be aware of its purposes.
+If an identifier is collected the user must be aware of its purposes.
 
 `Example: I make a purchase at a store and they ask if I want my receipt emailed to me.  That does not imply that they can use my email for marketing purposes as I had not consented to use the my data beyond the described intention. If a chat app requires my phone number for some sort of verification process, that does not allow them to share that information with 3rd parties unless I can prevent it.`
 
