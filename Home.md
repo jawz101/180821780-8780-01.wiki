@@ -4,7 +4,7 @@ https://www.ntia.doc.gov/federal-register-notice/2018/request-comments-developin
 
 "User" refers to U.S. citizens or customer of U.S. company regardless of citizenship.
 
-"User data" may include personally identifiable information, behavioral analytics and telemetry, sentiment, financial transactions, personal communication transactions and device logs, sensor data, media(photos, pictures, images, video, voice recordings, speech recognition, optical character recognition, creative works, transcription, handwriting), metadata, and device identifiers.
+"User data" may include personally identifiable information, behavioral analytics and telemetry, sentiment, financial transactions, personal communication transactions and device logs, sensor data, media(photos, pictures, images, video, voice recordings, speech recognition, optical character recognition, creative works, transcription, handwriting), location, usage data (excluding security logs), metadata, and device identifiers.
 
 N.B. - The examples provided are not intended to single any company out. Using real-world examples simply gives context to universal concerns.
 
