@@ -24,6 +24,9 @@ Systems must record user and administrator authentication and keep the audit imm
 
 Social Security Numbers, in whole or in part, must not be used for user verification in commerce. A physical Time-based One-time Password authenticator would reduce the value of personally identifiable information when verifying users.
 
+##
+Increased age from 13 to 16, prior to which companies must obtain ‘opt-in’ permission from the consumer before selling their data. -- excerpt from Californians for Consumer Privacy proposal
+
 ## User Consent and Disclosure
 
 Companies must prominently disclose any third parties and affiliates who have access to data and what specific types of data are collected and/or transferred to third parties prior to and remain accessible to the end user. The user must receive notification during collection and information on the frequency and amount of data prior to collection. All entities must be represented and individually consented at time of collection and previews of the data each entity collects must be accessible by the user.
