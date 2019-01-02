@@ -16,7 +16,7 @@ Firewalls, intrusion detection, and prevention must be implemented.
 Perform annual formal audit by one or more external third parties. Proof of remediation by X timeframe of all recommended critical, practical, or feasible vulnerabilities.
 todo: Establish a minimum definition of the classifications of vulnerabilities.
 
-Hardware and software must provide continual security updates for the lifetime of the product.  While there are innovations in hardware and, to a lesser extent, innovations in software which require newer hardware, hardware support lifecycles should account for ongoing security updates, and require minimumm user intervention and minimum downtime.
+Hardware and software must provide continual security updates for the lifetime of the product.  While there are innovations in hardware and, to a lesser extent, innovations in software which require newer hardware, hardware support lifecycles should account for ongoing security updates, and require minimumm user intervention and minimum downtime. --_inspired by points mentioned in the RFC offered by NTCA–The Rural Broadband Association_
 
 Service providers must implement an authentication scheme to prevent spoofing.  Neighbor spoofing, for example, is a common abuse in the telecom industry. If someone can pretend to be another subscriber, that is not sufficient authentication to establish a connection.
 
@@ -24,9 +24,12 @@ Systems must record user and administrator authentication and keep the audit imm
 
 Social Security Numbers, in whole or in part, must not be used for user verification in commerce. A physical Time-based One-time Password authenticator would reduce the value of personally identifiable information when verifying users.
 
+## Data Security and Breach Notification
+--alluded to in the proposal from the 21st Century Privacy Coalition
+
 ## User Consent and Disclosure
 
-Increased age from 13 to 16, prior to which companies must obtain ‘opt-in’ permission from the consumer before selling their data. -- excerpt from Californians for Consumer Privacy proposal
+Increased age from 13 to 16, prior to which companies must obtain ‘opt-in’ permission from the consumer before selling their data. -- _excerpt from Californians for Consumer Privacy proposal_
 
 Companies must prominently disclose any third parties and affiliates who have access to data and what specific types of data are collected and/or transferred to third parties prior to and remain accessible to the end user. The user must receive notification during collection and information on the frequency and amount of data prior to collection. All entities must be represented and individually consented at time of collection and previews of the data each entity collects must be accessible by the user.
 [The 600+ Companies PayPal Shares Your Data With](https://www.schneier.com/blog/archives/2018/03/the_600_compani.html)
@@ -86,7 +89,7 @@ If the user requests a company to delete data, they must delete all rows and dat
 
 `In some industries, such as healthcare, databases are not designed to hard delete data, as patient data critical and requires auditing. There may be a "delete flag" that is flipped in a row in the database but the record still exists on the backend. If the database is compromised, the attacker can see this soft deleted data because it is still present. Marketing data, however, is not critical data.`
 
-If deletion is unfeasible, _all_ data associated with the user may be scrambled or defaulted to an ambiguous value to maintain database integrity.  That is, not simply attributed to an anonymized identifier but all data on that user is set to a default ambiguous value for that data type (ex: datetimes set to '1900-01-01 00:00:00:00', varchars set to 'ZZZZ').  A database query can simply be designed to exclude "where not equal to 'ZZZZ'" to exclude all data on users that have been made ambiguous.
+If deletion is unfeasible, _all_ data associated with the user may be scrambled or defaulted to an ambiguous value to maintain database integrity.  That is, not simply attributed to an anonymized identifier but all data on that user is set to a default ambiguous value for that data type (ex: datetimes set to '1900-01-01 00:00:00:00', varchars set to 'ZZZZ').  A database query can simply be designed to exclude "where not equal to 'ZZZZ'" to exclude all data on users that have been made ambiguous. _(more aggressive definition than Verizon's proposal for "incentivizing data de-identification or pseudonymization", but accomodates their need to maintain database integrity.)_
 
 Opt-out and deletion should take no longer than 30 days with an optional choice to rescind request within the 30 days at the company's discretion.  An example might be the user requests deletion, has the choice to undo the request for 14 days, after which the company has 16 days to proceed with deleting.
 
