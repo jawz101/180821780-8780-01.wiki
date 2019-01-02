@@ -14,7 +14,9 @@ Companies must document and demostrate complexity requirements for user and admi
 Data must be secured in transit and at rest.
 Firewalls, intrusion detection, and prevention must be implemented.
 Perform annual formal audit by one or more external third parties. Proof of remediation by X timeframe of all recommended critical, practical, or feasible vulnerabilities.
-todo: Establish a minimum definition of the classifications of vulnerabilities must .
+todo: Establish a minimum definition of the classifications of vulnerabilities.
+
+Hardware and software must provide continual security updates for the lifetime of the product.  While there are innovations in hardware and, to a lesser extent, innovations in software which require newer hardware, hardware support lifecycles should account for ongoing security updates, and require minimumm user intervention and minimum downtime.
 
 Service providers must implement an authentication scheme to prevent spoofing.  Neighbor spoofing, for example, is a common abuse in the telecom industry. If someone can pretend to be another subscriber, that is not sufficient authentication to establish a connection.
 
